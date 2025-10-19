@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8">
+
+<h1>DeviantArt OAuth</h1>
+
+<pre id="code" style="white-space: pre-wrap;"></pre>
+
+<script>
+    const u = new URL(location);
+    const code = u.searchParams.get('code') || 'NO CODE (check the URL)';
+    
+    document.getElementById('code').textContent = code;
+</script>
